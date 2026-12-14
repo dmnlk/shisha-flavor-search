@@ -14,39 +14,47 @@ updates:
     commit-message:
       prefix: "deps"
       include: "scope"
+    # npm の PR はすべて package.json / pnpm-lock.yaml を触るため、グループを細かく
+    # 分けると同じ週の PR 同士が auto-merge の途中で必ずコンフリクトする。
+    # minor / patch は 1 本の PR にまとめ、major だけ別 PR にする
+    # (一緒に上げる必要があるパッケージは major 用グループで束ねる)。
+    # グループは上から順に評価され、最初にマッチしたものに入る。
     groups:
-      next:
+      next-major:
         patterns:
           - "next"
           - "@next/*"
-      react:
+        update-types:
+          - "major"
+      react-major:
         patterns:
           - "react"
           - "react-dom"
           - "@types/react"
           - "@types/react-dom"
-      tailwind:
+        update-types:
+          - "major"
+      tailwind-major:
         patterns:
           - "tailwindcss"
           - "@tailwindcss/*"
-          - "postcss"
-      testing:
+        update-types:
+          - "major"
+      testing-major:
         patterns:
           - "vitest"
           - "@vitest/*"
-          - "vitest-*"
-          - "jsdom"
-          - "@vitejs/plugin-react"
-          - "@testing-library/*"
-      linting:
+        update-types:
+          - "major"
+      sentry-major:
         patterns:
-          - "@biomejs/biome"
-      typescript:
-        patterns:
-          - "typescript"
-          - "@types/node"
+          - "@sentry/*"
+        update-types:
+          - "major"
       minor-and-patch:
         applies-to: version-updates
+        patterns:
+          - "*"
         update-types:
           - "minor"
           - "patch"
