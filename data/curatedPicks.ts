@@ -12,14 +12,14 @@ export interface CuratedPick {
 }
 
 export const EDITORS_PICKS: CuratedPick[] = [
-  { id: 34, note: 'トルコ産AdalyaのHavana。キューバの首都に着想したラム調の甘みとタバコのニュアンスが絡む、ラテン系カクテルテイストの異色作。' },
-  { id: 1329, note: 'ロシア産BoncheのSingapore Sling。チェリーリキュールと柑橘が絡む伝説的シンガポールカクテルに着想した、鮮やかなフルーツカクテル系。' },
-  { id: 1349, note: 'ヨルダン産ButaのBlueberry Cake。熟したブルーベリーの酸みとケーキ生地のバニラ甘みが一体になった、リッチなデザート系。' },
-  { id: 467, note: 'ヨルダン産Al WahaのCinnamon。シナモンの温かいスパイス感と甘みが直球で届く、中東産スパイス系の素材感ある定番。' },
-  { id: 5426, note: 'ロシア産DeusのOrange Blossom。オレンジの花から抽出した繊細なフローラルノートと柑橘の軽さが際立つ、華やかな一本。' },
-  { id: 3174, note: 'UAE産LayalinaのCafe Cream。コーヒーのコクとクリームのまろやかな甘みが溶け合う、中東産コーヒー系のデザートフレーバー。' },
-  { id: 5042, note: '米国産TrifectaのCucumber Mojito。キュウリの清涼なグリーン感とミントのモヒートが組み合わさった、ユニークなハーブ系。' },
-  { id: 3012, note: 'トルコ産JiBiARのCardamom。カルダモンの複雑な辛みと芳香が前面に出る、中東茶文化に根ざしたスパイス系の異色作。' },
-  { id: 4645, note: '米国産StarbuzzのBold Spiced Chai。シナモン・カルダモン・ジンジャーが折り重なる、本格インドチャイ着想の重厚なスパイス系。' },
-  { id: 5327, note: 'ロシア産MustHaveのEarl Grey。ベルガモットの爽やかな柑橘香と紅茶のタンニン感を再現した、本格ティー系の端正な一本。' },
+  { id: 4845, note: '米国産TangiersのNoir Pumpkin。パンプキンの素朴な甘みを据えた、Noirラインらしい濃厚な秋のフレーバー。' },
+  { id: 1752, note: 'ロシア産DarksideのVirgin Peach。ピーチの瑞々しい甘みを素直に狙った、ロシア系フルーツの定番。' },
+  { id: 2641, note: '米国産FumariのMojito Mojo。ミントとライムのモヒート系で、爽快感を求める人向けの清涼系。' },
+  { id: 4297, note: 'トルコ産SerbetliのPistachio Ice Cream。ピスタチオのアイスクリームを思わせるナッツ系デザート。' },
+  { id: 3525, note: 'エジプト産El NakhlaのCoconut。ココナッツの甘い香りが主役の、トロピカル系のシンプルな一本。' },
+  { id: 5666, note: 'インドネシア産TombaccoのTokyo Matcha Wafer。抹茶とウエハースを組み合わせた、和テイストのデザート系。' },
+  { id: 2823, note: '米国産HookafinaのChai Latte。チャイとミルクの組み合わせで、スパイスとクリーミーさが同居する一本。' },
+  { id: 3382, note: 'ヨルダン産MazayaのCoffee with Cardamom。コーヒーにカルダモンを合わせた、中東らしい組み合わせ。' },
+  { id: 184, note: 'UAE産Al FakherのCola。コーラをそのままフレーバー化した、遊び心のある清涼飲料系。' },
+  { id: 5377, note: 'ロシア産DogmaのLemon Drops。レモンキャンディを連想させる、甘酸っぱい柑橘系。' },
 ]
