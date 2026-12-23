@@ -336,9 +336,12 @@ ID: 5389 — ロシアの主要小売 (kalyan-hut / bigsmokestore / hookahhouse 
 | **Sapphire Crown** (ロシア) | **htreviews.org** | `/tobaccos/sapphire-crown/main/<slug>` の `uploads/objects/<n>/<hash>.webp` が 1500px 正方形の缶写真で全銘柄にある (2026-11: 17/17)。新作は 1280×720 の横長写真のことがあるので `sips -c 720 720 --cropOffset 0 280` で正方形に切る |
 | **Tombacco Whiteline 2026 新作** | **tombacco.co.id** (公式) | `/new-flavors` と `/whiteline/` の `wp-content/uploads/<yyyy>/<mm>/<name>.webp` (1536px)。パッケージ写真ではなく素材イラスト/料理写真のキービジュアルだが、**ユーザー承認済み (2026-11) で採用**。公式に無い Cardamon は日本代理店 **shisha-monster.com** (Shopify、`products.json` の vendor `Tombacco White FS`) の同系統画像。`.webp` 拡張子で実体が JPEG のファイルがあるので `file` で確認して拡張子を合わせる |
 | **Debaj** | **debajtobacco.com** (公式 WordPress) | `/product/<flavor>-flavor/` の `wp-content/uploads/<yyyy>/<mm>/<n>.jpg` (800px 箱写真)。日本の Shopify 3 店 (tokyoshisha / cloud-jp / シーシャ卸) に無い新作はここで取れる |
+| **BAZA** (ロシア) | **htreviews.org** `/tobaccos/baza/polegche/<slug>` (軽め・ベージュ箱) / `/pokrepche/<slug>` (強め・茶箱) | slug はロシア語翻字 (Butter = `slivochnoye-maslo`、Blue Haskap = `zhimolost`、Fir = `pikhta`、Suede = `zamsha` 等)。画像は 2644×2800 の白地に細長い箱が小さく写るので `magick -fuzz 4% -trim` (影付きは 18%) → `-extent 1200x800` で余白を詰める。Fan / No Aroma 5 / No Aroma 7 は対応ページを確定できず未取得 (2026-12: 24/27) |
 | **TUMBAKI** (トルコ、日本 50g 箱) | **39shisha.com** (日本物販) | `/product-list/1` で TUMBAKI 製品ページ番号を特定し、個別ページの `/data/sankyushisha/product/<date>_<hash>.jpg` (公式パッケージ画像 1600px級) を取る。**tumbaki.de (独公式) は 200g/500g/1kg の別ライン (BANAN1 SLUSH 等の leet 表記) で日本の 50g 箱ラインnaming と互換なし** |
 
 ## 落とし穴
+
+- **Darkside China Exclusive (#〜TEA 系)**: htreviews の画像は手持ち動画のキャプチャで不採用 (2026-12)。公式キービジュアルが出るまでスキップ
 
 - **Shopify CDN**: `cdn.shopify.com` 直リンクが取得できるので、商品ページより CDN の方が速い
 - **WordPress CDN (i0.wp.com)**: URL に `?fit=2000%2C2000&ssl=1` 等のクエリパラメータが付く場合は除去してよい (なくても元画像が返る)。`&amp;` が HTML エンティティのまま混入しやすいので `&` に正規化すること
