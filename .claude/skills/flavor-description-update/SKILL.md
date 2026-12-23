@@ -296,6 +296,10 @@ pnpm lint && pnpm test && pnpm typecheck
   公告名にライン表記が無く、グレープフルーツ / スキットルズ / ブルーベリー (White + Black)、パッションフルーツ / マンゴー (White + Cigar) は
   両ラインを併記。未記載は対応ページが見つからない ウイスキー (Black Line に Торфяной виски はあるが同一と確定できず) /
   シダーベリーパイナップル / ハニートロピカルフルーツ / ロータスビスコス。
+- 2026-12: shisha-update (MOF 2026-12-07〜12-22) の新規 45 id に対し 29 id 解決。BAZA 24 キー (htreviews `/tobaccos/baza/polegche/` `/pokrepche/`、
+  公式説明は大半が 1 文のみなので評価分布を添えた。Fan / No Aroma 5 / No Aroma 7 は対応ページ不明)、DARKSIDE 5 キー
+  (`/china-exclusive/<slug>` のティー 4 種 + `core/blueberry-blast-20`)。**未解決**: JENT 100g 瓶 9 種 (htreviews は現地名 Green Witch 等で
+  公告名と対応が取れない)、Al Waha Elite Edition 4 種 (Cherry / Dulce De Leche / Hawaii Beach / Red Apple)。
 - **記事が無く見送ったブランド**: Nirvana (公告は旧 Super Shisha ライン、ブログは
   Eclipse / Othmani で銘柄が全く重ならない) / Malaki (12 キー中 2 件しか記事が無い) /
   Dozaj (119 キーに対し Dozaj Black の記事 4 本のみ)
