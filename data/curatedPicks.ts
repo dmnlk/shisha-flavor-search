@@ -12,14 +12,14 @@ export interface CuratedPick {
 }
 
 export const EDITORS_PICKS: CuratedPick[] = [
-  { id: 4845, note: '米国産TangiersのNoir Pumpkin。パンプキンの素朴な甘みを据えた、Noirラインらしい濃厚な秋のフレーバー。' },
+  { id: 5557, note: 'トルコ産SerbetliのTurkish Baklava。バクラヴァの蜜とナッツの甘さを狙った、トルコらしいデザート系。' },
   { id: 1752, note: 'ロシア産DarksideのVirgin Peach。ピーチの瑞々しい甘みを素直に狙った、ロシア系フルーツの定番。' },
-  { id: 2641, note: '米国産FumariのMojito Mojo。ミントとライムのモヒート系で、爽快感を求める人向けの清涼系。' },
-  { id: 4297, note: 'トルコ産SerbetliのPistachio Ice Cream。ピスタチオのアイスクリームを思わせるナッツ系デザート。' },
-  { id: 3525, note: 'エジプト産El NakhlaのCoconut。ココナッツの甘い香りが主役の、トロピカル系のシンプルな一本。' },
-  { id: 5666, note: 'インドネシア産TombaccoのTokyo Matcha Wafer。抹茶とウエハースを組み合わせた、和テイストのデザート系。' },
+  { id: 4796, note: '米国産TangiersのNoir Lemon。レモンをタバコ感のあるNoirラインで仕上げた、骨太な柑橘系。' },
+  { id: 3565, note: 'エジプト産NakhlaのChocomint。チョコとミントを合わせた、定番のデザート×清涼の組み合わせ。' },
+  { id: 5595, note: 'インドネシア産TombaccoのWhiteline Melon。メロンの甘さを軽めのラインで楽しむフルーツ系。' },
+  { id: 5115, note: '米国産TrifectaのTobacco Cherry Plum。チェリーとプラムの果実味を合わせたフルーツ系。' },
   { id: 2823, note: '米国産HookafinaのChai Latte。チャイとミルクの組み合わせで、スパイスとクリーミーさが同居する一本。' },
   { id: 3382, note: 'ヨルダン産MazayaのCoffee with Cardamom。コーヒーにカルダモンを合わせた、中東らしい組み合わせ。' },
   { id: 184, note: 'UAE産Al FakherのCola。コーラをそのままフレーバー化した、遊び心のある清涼飲料系。' },
-  { id: 5377, note: 'ロシア産DogmaのLemon Drops。レモンキャンディを連想させる、甘酸っぱい柑橘系。' },
+  { id: 4626, note: '米国産StarbuzzのBold Golden Grape。Boldラインのゴールデングレープで、ぶどうの甘みを濃く出した一本。' },
 ]
